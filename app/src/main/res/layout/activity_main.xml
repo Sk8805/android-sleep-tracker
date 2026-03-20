@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sleep_bg"
+    android:padding="24dp">
+
+    <!-- Header -->
+    <TextView
+        android:id="@+id/headerTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="32dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="@string/header_title"
+        android:textColor="@color/sleep_primary"
+        android:textSize="28sp" />
+
+    <!-- Main Card -->
+    <LinearLayout
+        android:id="@+id/timerCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/headerTitle"
+        android:layout_marginTop="48dp"
+        android:background="@drawable/bg_card"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <Chronometer
+            android:id="@+id/chronometer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-light"
+            android:textColor="@color/sleep_text_main"
+            android:textSize="56sp" />
+
+        <TextView
+            android:id="@+id/sleepStage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:alpha="0.8"
+            android:fontFamily="sans-serif"
+            android:text="@string/sleep_stage_awake"
+            android:textColor="@color/sleep_accent"
+            android:textSize="18sp"
+            android:textAllCaps="true"
+            android:letterSpacing="0.1"/>
+    </LinearLayout>
+
+    <!-- Controls -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/timerCard"
+        android:layout_marginTop="48dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/startBtn"
+            android:layout_width="240dp"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_btn_start"
+            android:text="@string/start"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textAllCaps="false"
+            android:fontFamily="sans-serif-medium"
+            android:elevation="4dp"
+            android:layout_marginBottom="16dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/stopBtn"
+            android:layout_width="240dp"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_btn_stop"
+            android:text="@string/stop"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textAllCaps="false"
+            android:fontFamily="sans-serif-medium"
+            android:elevation="4dp"
+            android:layout_marginBottom="16dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/resetBtn"
+            android:layout_width="160dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_btn_reset"
+            android:text="@string/reset"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textAllCaps="false"
+            android:fontFamily="sans-serif"
+            android:alpha="0.7"/>
+    </LinearLayout>
+
+</RelativeLayout>

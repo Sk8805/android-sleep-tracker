@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">SleepTracker</string>
+    <string name="sleep_stage_awake">Sleep Stage: Awake</string>
+    <string name="sleep_stage_light">Sleep Stage: Light Sleep</string>
+    <string name="sleep_stopped">Sleep Stopped</string>
+    <string name="tracking_not_started">Tracking not started</string>
+    <string name="start">Start Tracking</string>
+    <string name="stop">End Session</string>
+    <string name="reset">Reset Timer</string>
+    <string name="header_title">Sleep Pulse</string>
+</resources>
